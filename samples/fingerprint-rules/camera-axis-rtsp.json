@@ -1,0 +1,14 @@
+{
+  "ruleId": "camera-axis-rtsp",
+  "name": "Axis camera via OUI + RTSP",
+  "priority": 100,
+  "deviceType": "IP_CAMERA",
+  "deviceModel": "Generic Axis Camera",
+  "score": 75,
+  "conditions": [
+    { "field": "ouiVendor", "op": "contains", "value": "Axis" },
+    { "field": "mdnsServices", "op": "contains", "value": "_rtsp._tcp.local" },
+    { "field": "ports", "op": "contains", "value": 554 }
+  ],
+  "enabled": true
+}

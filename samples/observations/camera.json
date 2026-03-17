@@ -1,0 +1,11 @@
+{
+  "siteId": "home-001",
+  "mac": "AA:BB:CC:DD:EE:FF",
+  "hostname": "cam-x2-7f91",
+  "ouiVendor": "Axis",
+  "mdnsServices": ["_rtsp._tcp.local"],
+  "destinations": ["api.vendor-camera.com", "time.vendor.net"],
+  "ports": [123, 443, 554],
+  "ja3": "771,4865-4866-4867",
+  "observedAt": "2026-03-17T10:15:00Z"
+}

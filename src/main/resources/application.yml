@@ -1,0 +1,31 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: cujo-like-iot-security-platform
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+app:
+  aws:
+    region: us-east-1
+    endpoint: http://localhost:4566
+    access-key: test
+    secret-key: test
+    s3:
+      bucket-name: iot-security-artifacts
+    dynamo:
+      device-profiles-table: iot-device-profiles
+      device-reputations-table: iot-device-reputations
+      policy-decisions-table: iot-policy-decisions
+      url-reputations-table: iot-url-reputations
+
+logging:
+  level:
+    root: INFO
+    com.example.iotsecurity: INFO

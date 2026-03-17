@@ -1,0 +1,11 @@
+{
+  "siteId": "home-001",
+  "mac": "11:22:33:44:55:66",
+  "hostname": "printer-office",
+  "ouiVendor": "HP",
+  "mdnsServices": ["_ipp._tcp.local"],
+  "destinations": ["hp-print-cloud.example"],
+  "ports": [631, 9100, 443],
+  "ja3": "771,4865-4866-4867",
+  "observedAt": "2026-03-17T10:15:00Z"
+}
